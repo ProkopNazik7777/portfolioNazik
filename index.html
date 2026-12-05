@@ -239,6 +239,8 @@ footer a:hover{color:var(--ink)}
 .lb .id{font:12px "JetBrains Mono",monospace;color:var(--mute);overflow-wrap:anywhere}
 
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none;filter:none}#boot{display:none}}
+.sheetbox{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 0 30px #7b2dff33}
+.sheetbox iframe{display:block;width:100%;height:min(70vh,640px);min-height:380px;border:0}
 </style>
 </head>
 <body>
@@ -264,6 +266,7 @@ footer a:hover{color:var(--ink)}
         <li><a href="#machines">Машини</a></li>
         <li><a href="#challenges">Челенджі</a></li>
         <li><a href="#academy">Academy</a></li>
+        <li><a href="#sheet">Таблиця</a></li>
       </ul>
     </nav>
   </div>
@@ -329,6 +332,7 @@ footer a:hover{color:var(--ink)}
       <button class="tab" role="tab" id="t-machines" data-p="machines">Віртуальні машини <small>10</small></button>
       <button class="tab" role="tab" id="t-challenges" data-p="challenges">Челенджі <small>10</small></button>
       <button class="tab" role="tab" id="t-academy" data-p="academy">HTB Academy <small>6</small></button>
+      <button class="tab" role="tab" id="t-sheet" data-p="sheet">Таблиця</button>
     </div>
   </nav>
 
@@ -354,6 +358,12 @@ footer a:hover{color:var(--ink)}
     <div class="head"><div><div class="kicker">// htb academy</div><h2>Модулі <span class="n">Academy</span></h2></div>
       <p>Завершені навчальні модулі HTB Academy: операційні системи, мережі й аналіз трафіку.</p></div>
     <div class="list" id="g-academy"></div>
+  </div></section>
+
+  <section class="panel block" id="p-sheet" role="tabpanel" aria-labelledby="t-sheet"><div class="wrap">
+    <div class="head"><div><div class="kicker">// google sheets</div><h2>Моя <span class="n">таблиця</span></h2></div>
+      <a class="btn main" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vThnmEGi5eYHGsBR1qhFfZVpoLJjwyb2xQMnvUKwXdggH8h2S_aJj7GEeUCDX3b35fg2b-6FwoCtD-A/pubhtml" target="_blank" rel="noopener noreferrer">Перейти до таблиці <span aria-hidden="true">→</span></a></div>
+    <div class="sheetbox"><iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vThnmEGi5eYHGsBR1qhFfZVpoLJjwyb2xQMnvUKwXdggH8h2S_aJj7GEeUCDX3b35fg2b-6FwoCtD-A/pubhtml?widget=true&amp;headers=false" title="Таблиця" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
   </div></section>
 
 </main>
